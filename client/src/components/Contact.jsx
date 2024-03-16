@@ -11,6 +11,7 @@ import swal from "sweetalert";
 
 const Contact = () => {
   const apiUrl = import.meta.env.VITE_APP_API_URL;
+  const apiKey = import.meta.env.VITE_APP_API_KEY;
 
   const formRef = useRef();
   const [loading, setLoading] = useState(false);
@@ -29,6 +30,7 @@ const Contact = () => {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
+          "x-api-key": apiKey,
         },
         body: JSON.stringify(data),
       });

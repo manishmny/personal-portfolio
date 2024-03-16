@@ -36,7 +36,7 @@ export const navLinks = [
 
 const socialMedia = {
   linkedin: "https://in.linkedin.com/in/manish-kamalwa-a15217204",
-  github: "https://github.com/manish-kamalwa",
+  github: "https://github.com/manishmny",
   instagram: "https://www.instagram.com/__mr.editz_",
 };
 const services = [
