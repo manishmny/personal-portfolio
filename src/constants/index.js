@@ -12,6 +12,7 @@ import {
   nodejs,
   mongodb,
   git,
+  tradesmate,
   techno,
   metal,
   pathway,
@@ -147,9 +148,29 @@ const testimonials = [
 
 const projects = [
   {
+    name: "Tradesmate",
+    description:
+      "Developed a comprehensive platform offering stock trading courses with integrated Razorpay payment solutions, featuring real-time stock data, candlestick graphs, and various trading indicators for an enhanced learning experience.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mysql",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: tradesmate,
+  },
+  {
     name: "Technoidols",
     description:
-      "Developed a portfolio website showcasing the company's services in SEO, web development, and app development, with an integrated inquiry function for seamless client engagement.",
+      "Developed a portfolio website showcasing the company's services in SEO, web development, and app development, with an integrated inquiry function for seamless client engagement. Integrated Framer Motion for animating sections and the cursor to enhance user interaction.",
     tags: [
       {
         name: "react",

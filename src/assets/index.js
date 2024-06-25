@@ -17,6 +17,7 @@ import tailwind from "./tech/tailwind.png";
 
 import reflom from "./company/reflom.png";
 
+import tradesmate from "./tradesmate.png";
 import techno from "./techno.png";
 import metal from "./metal.png";
 import pathway from "./pathway.png";
@@ -44,6 +45,7 @@ export {
   reflom,
   hero,
   astronaut,
+  tradesmate,
   techno,
   metal,
   pathway,
