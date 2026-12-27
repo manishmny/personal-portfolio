@@ -12,6 +12,13 @@ lerna-debug.log*
 /.env
 /package-lock.json
 /dist
+/coverage
+/playwright-report
+/test-results
+/reports
+*.tsbuildinfo
+.env.*
+!.env.example
 
 dist-ssr
 *.local

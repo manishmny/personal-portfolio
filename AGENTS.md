@@ -1,0 +1,23 @@
+# Portfolio development conventions
+
+- Use React, Vite, strict TypeScript, and native section anchors. No Next.js or React Router.
+- Keep only the approved full-stack PDF and its shared src/content/resume.ts configuration.
+- The existing Vercel URL must remain unchanged unless the owner authorizes a domain change.
+- Enquiries use Formspree through VITE_FORMSPREE_ENDPOINT. No Netlify Forms, custom API, backend, database, or Vercel Functions are required.
+- An absent or invalid endpoint must offer direct email; never report success without a verified provider response.
+- Browser Zod is not server-side validation. Secrets never belong in Vite variables.
+- No GitHub API, statistics, repository feed, GitHub Actions, or custom CI/CD.
+- Keep profile, employment, project and contribution content centralized.
+- Publish only resume-confirmed or explicitly confirmed facts. Use hands-on backend experience without a duration.
+- NILE is Phase 1 development; LONY is a live product with frontend/maintenance contributions.
+- Project figures describe scope, not personal exclusivity or business outcomes.
+- Linxed, Tifto, and Marketplace remain unpublished until confirmed.
+- Do not invent outbox/retry/concurrency guarantees, AI model development, availability, testimonials, or performance improvements.
+- Preserve an engineering-focused introduction, featured projects, experience, contributions, and contact/resume flow. Do not reintroduce separate about/skills/education sections.
+- Keep project details in native accessible dialogs: focus trap, Escape, restoration, mobile scrolling, and scroll locking.
+- Both themes, keyboard access, visible focus, reduced motion, and all documented widths must work.
+- Important copy/metrics must remain visible without waiting for animation. Motion is restrained and content remains readable.
+- Remove unused code and obsolete assets when scope changes; retain useful local tests and required licenses.
+- Run formatting, lint, strict type/unused checks, relevant unit/browser tests, production build, and measured Lighthouse.
+- Mock all provider requests in tests. Never send real enquiries or modify production accounts without explicit authorization.
+- Report actual results and configuration gaps; do not claim deployed delivery or complete accessibility conformance from local tests.
